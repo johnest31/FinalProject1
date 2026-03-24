@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+mediapipe
+sqlalchemy
+python-multipart
+opencv-python-headless
+numpy
+websockets

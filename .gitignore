@@ -1,0 +1,44 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.yarn/
+
+# React Native
+ios/build/
+android/build/
+android/app/build/
+android/.gradle/
+local.properties
+*.jsbundle
+*.keystore
+!debug.keystore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv
+.env
+
+# Database
+!smartfit.db
+# *.sqlite3 (uncomment if you want to keep general sqlite files ignored)
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Subproject .git folders (just in case)
+**/ .git
