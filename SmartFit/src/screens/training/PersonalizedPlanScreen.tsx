@@ -106,7 +106,7 @@ const ExpandableDayCard = ({ day }: { day: WorkoutDay }) => {
 const PersonalizedPlanScreen = () => {
     const navigation = useNavigation<PersonalizedPlanNavigationProp>();
     const route = useRoute<PersonalizedPlanRouteProp>();
-    
+
     const { userIntake } = route.params || {};
     const [plan, setPlan] = useState<WeeklyPlan | null>(null);
 
@@ -122,8 +122,8 @@ const PersonalizedPlanScreen = () => {
     return (
         <View style={styles.container}>
             <StatusBar barStyle="light-content" />
-            <ImageBackground 
-                source={require('../../assets/images/bg_profile.jpg')} 
+            <ImageBackground
+                source={require('../../assets/images/bg_profile.jpg')}
                 style={StyleSheet.absoluteFill}
                 resizeMode="cover"
             >
@@ -132,7 +132,7 @@ const PersonalizedPlanScreen = () => {
                 <ScrollView contentContainerStyle={styles.scroll}>
                     {/* Header */}
                     <Text style={styles.title}>Your AI Training Plan</Text>
-                    
+
                     {/* Tags */}
                     <View style={styles.tagsContainer}>
                         <View style={styles.tag}>
@@ -162,8 +162,8 @@ const PersonalizedPlanScreen = () => {
                         <ExpandableDayCard key={day.dayNumber} day={day} />
                     ))}
 
-                    <TouchableOpacity 
-                        style={styles.saveBtn} 
+                    <TouchableOpacity
+                        style={styles.saveBtn}
                         onPress={async () => {
                             const success = await Database.savePersonalizedPlan(plan);
                             if (success) {
